@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Скачать 10 презентаций</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <!-- Дополнительные иконки Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+      .presentation-card {
+        transition: transform 0.2s;
+        height: 100%;
+      }
+      .presentation-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      }
+      .download-btn {
+        width: 100%;
+      }
+      .card-footer {
+        background-color: transparent;
+        border-top: none;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Навигационная панель -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <i class="bi bi-file-earmark-slides"></i> Презентации
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Переключатель навигации">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#presentations">Все презентации</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Выпадающий список
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#presentation1">Презентация 1</a></li>
+                <li><a class="dropdown-item" href="#presentation2">Презентация 2</a></li>
+                <li><a class="dropdown-item" href="#presentation3">Презентация 3</a></li>
+                <li><a class="dropdown-item" href="#presentation4">Презентация 4</a></li>
+                <li><a class="dropdown-item" href="#presentation5">Презентация 5</a></li>
+                <li><a class="dropdown-item" href="#presentation6">Презентация 6</a></li>
+                <li><a class="dropdown-item" href="#presentation7">Презентация 7</a></li>
+                <li><a class="dropdown-item" href="#presentation8">Презентация 8</a></li>
+                <li><a class="dropdown-item" href="#presentation9">Презентация 9</a></li> 
+                <li><a class="dropdown-item" href="#presentation10">Презентация 10</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Поиск презентаций" aria-label="Поиск">
+            <button class="btn btn-outline-success" type="submit">Поиск</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Основной контент -->
+    <div class="container mt-4" id="presentations">
+      <div class="row mb-4">
+        <div class="col-12">
+          <h1 class="text-center">Коллекция презентаций</h1>
+          <p class="text-center text-muted">Скачайте любую из 10 презентаций в формате PowerPoint</p>
+        </div>
+      </div>
+      
+      <!-- Первая строка с 5 презентациями -->
+      <div class="row g-4 mb-4">
+        <!-- Презентация 1 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation1">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #d93e3e;"></i>
+              <h5 class="card-title mt-2">Презентация 1</h5>
+              <p class="card-text text-muted">Реализация экспертных систем в предметной области.</p>
+              <p class="text-muted small">628 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya1.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 2 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation2">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #3e8ed9;"></i>
+              <h5 class="card-title mt-2">Презентация 2</h5>
+              <p class="card-text text-muted">Реализация экспертных систем в предметной области.</p>
+              <p class="text-muted small">60 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya2.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 3 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation3">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #3ed97a;"></i>
+              <h5 class="card-title mt-2">Презентация 3</h5>
+              <p class="card-text text-muted">Фреймовая модель представления знаний.</p>
+              <p class="text-muted small">189 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya3.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 4 (обновленная) -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation4">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #d9b13e;"></i>
+              <h5 class="card-title mt-2">Презентация 4</h5>
+              <p class="card-text text-muted">Практические методы извлечения знаний</p>
+              <p class="text-muted small">2265 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya4.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 5 (обновленная) -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation5">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #b13ed9;"></i>
+              <h5 class="card-title mt-2">Презентация 5</h5>
+              <p class="card-text text-muted">Практическая методика анализа текстов с целью извлечения и структурирования знаний.</p>
+              <p class="text-muted small">1062 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya5.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Вторая строка с 5 презентациями -->
+      <div class="row g-4 mb-4">
+        <!-- Презентация 6 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation6">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #d93e8a;"></i>
+              <h5 class="card-title mt-2">Презентация 6</h5>
+              <p class="card-text text-muted">Общие положения метода приобретения знаний из примеров.</p>
+              <p class="text-muted small">22321 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya6.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 7 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation7">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #8ad93e;"></i>
+              <h5 class="card-title mt-2">Презентация 7</h5>
+              <p class="card-text text-muted">Нечеткая логика. Основные характеристики нечетких множеств.</p>
+              <p class="text-muted small">68 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya7.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 8 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation8">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #3ec5d9;"></i>
+              <h5 class="card-title mt-2">Презентация 8</h5>
+              <p class="card-text text-muted">Область применения и задачи</p>
+              <p class="text-muted small">68 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya8.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 9 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation9">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #d98c3e;"></i>
+              <h5 class="card-title mt-2">Презентация 9</h5>
+              <p class="card-text text-muted">Нейронные сети</p>
+              <p class="text-muted small">769 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="files/prezentaciya9.pptx" class="btn btn-primary download-btn" download>
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Презентация 10 -->
+        <div class="col-md-6 col-lg-4 col-xl-2" id="presentation10">
+          <div class="card presentation-card">
+            <div class="card-body text-center">
+              <i class="bi bi-file-earmark-slides" style="font-size: 3rem; color: #3e6cd9;"></i>
+              <h5 class="card-title mt-2">Презентация 10</h5>
+              <p class="card-text text-muted">Заключение и выводы</p>
+              <p class="text-muted small">943 КБ</p>
+            </div>
+            <div class="card-footer text-center">
+              <a href="#" class="btn btn-primary download-btn" onclick="downloadPresentation('presentation10', 'Презентация_10_Заключение.pptx')">
+                <i class="bi bi-download"></i> Скачать
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Информационная строка о количестве презентаций -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <div class="alert alert-info text-center">
+            <i class="bi bi-info-circle"></i> Всего доступно для скачивания: <strong>10 презентаций</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+    
+    <!-- Скрипт для скачивания презентаций -->
+    <script>
+      function downloadPresentation(presentationId, fileName) {
+        // Создаем демо-контент для презентации
+        // В реальном проекте здесь должна быть ссылка на реальный файл
+        const demoContent = `
+          Это демо-версия презентации ${presentationId}.
+          В реальном проекте здесь должен быть реальный файл презентации.
+          
+          Для настоящего файла нужно:
+          1. Заменить функцию downloadPresentation
+          2. Или использовать прямые ссылки на файлы
+          
+          Пример: <a href="files/presentation1.pptx" download>
+        `;
+        
+        // Создаем Blob с содержимым
+        const blob = new Blob([demoContent], { type: 'application/vnd.openxmlformats-officedocument.presentationml.presentation' });
+        
+        // Создаем ссылку для скачивания
+        const url = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = fileName;
+        document.body.appendChild(a);
+        a.click();
+        
+        // Очищаем
+        window.URL.revokeObjectURL(url);
+        document.body.removeChild(a);
+        
+        // Показываем уведомление (опционально)
+        alert(`Скачивание ${fileName} началось (демо-режим)`);
+        
+        // Предотвращаем переход по ссылке
+        return false;
+      }
+    </script>
+  </body>
+</html>
